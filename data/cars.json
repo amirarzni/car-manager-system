@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "model": "BMW 530i",
+        "color": "Black",
+        "price": 58000
+    },
+    {
+        "id": 2,
+        "model": "Toyota Corolla LE",
+        "color": "White",
+        "price": 22325
+    },
+    {
+        "id": 3,
+        "model": "Hyundai Elantra SE",
+        "color": "Silver",
+        "price": 22125
+    },
+    {
+        "id": 4,
+        "model": "Mazda3 2.5 S",
+        "color": "Red",
+        "price": 24150
+    },
+    {
+        "id": 5,
+        "model": "Kia K4 LX",
+        "color": "Blue",
+        "price": 23165
+    },
+    {
+        "id": 6,
+        "model": "Mercedes-Benz G-Class",
+        "color": "White",
+        "price": 150000
+    }
+]
